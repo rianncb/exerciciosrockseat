@@ -1,0 +1,5328 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "OZRml8S0gKJbaCS_6ClID",
+      "type": "rectangle",
+      "x": 995,
+      "y": 160,
+      "width": 482,
+      "height": 516,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "ak",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 674369407,
+      "version": 168,
+      "versionNonce": 905611007,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1797258098454,
+      "created": 1797256958533,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "VYY53AdPTswVRRlYuAQ4O",
+      "type": "line",
+      "x": 1013,
+      "y": 228,
+      "width": 444,
+      "height": 1,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "al",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1236831135,
+      "version": 123,
+      "versionNonce": 219932769,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1797258213867,
+      "created": 1797256969237,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          444,
+          -1
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": false
+    },
+    {
+      "id": "Ws4_SNP_-YEP9igAcyre0",
+      "type": "line",
+      "x": 1017,
+      "y": 324,
+      "width": 441,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "am",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1648416945,
+      "version": 171,
+      "versionNonce": 1678688351,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1797257390530,
+      "created": 1797256978114,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          441,
+          0
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": false
+    },
+    {
+      "id": "CYVQAuSxknToViYjNjOjC",
+      "type": "line",
+      "x": 1013,
+      "y": 417,
+      "width": 444,
+      "height": 2,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "an",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 27298303,
+      "version": 253,
+      "versionNonce": 571780209,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1797258098454,
+      "created": 1797256985290,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          444,
+          -2
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": false
+    },
+    {
+      "id": "m1ZbkSEZ5id2ITx4qKEI_",
+      "type": "line",
+      "x": 1013,
+      "y": 522,
+      "width": 445,
+      "height": 1,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "anV",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1147409983,
+      "version": 255,
+      "versionNonce": 247634111,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1797257405563,
+      "created": 1797257056700,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          445,
+          -1
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": false
+    },
+    {
+      "id": "EwG8QMggY0JSommkHqp2Z",
+      "type": "line",
+      "x": 1016,
+      "y": 631,
+      "width": 438,
+      "height": 1,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "anl",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1901248337,
+      "version": 297,
+      "versionNonce": 1826434865,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1797257413546,
+      "created": 1797257060900,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          438,
+          -1
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": false
+    },
+    {
+      "id": "_vh9IjYUS6MPzWSLIpr5j",
+      "type": "line",
+      "x": 1156,
+      "y": 164,
+      "width": 0,
+      "height": 510,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "ap",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 687452831,
+      "version": 108,
+      "versionNonce": 942624543,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1797258098454,
+      "created": 1797257069056,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          510
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": false
+    },
+    {
+      "id": "SMP5kbhXuUVXA5NoZ9GB_",
+      "type": "line",
+      "x": 1298,
+      "y": 160,
+      "width": 0,
+      "height": 510,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "apV",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1825429233,
+      "version": 151,
+      "versionNonce": 545781329,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1797258098454,
+      "created": 1797257418351,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          510
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": false
+    },
+    {
+      "id": "XneE3iQ4ym-nUmwZJCI2E",
+      "type": "text",
+      "x": 263.54225463867067,
+      "y": 616.5,
+      "width": 605.9275512695312,
+      "height": 30.000000000000057,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0l",
+      "roundness": null,
+      "seed": 172934239,
+      "version": 78,
+      "versionNonce": 1792957871,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1797258262173,
+      "created": 1797258138664,
+      "link": null,
+      "locked": false,
+      "text": "Eu vou ao cinema ou fico em casa assistindo séries.",
+      "fontSize": 24.000000000000046,
+      "baseFontSize": null,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Eu vou ao cinema ou fico em casa assistindo séries.",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "labelPosition": null
+    },
+    {
+      "id": "6B5NrN8pMFINI3kBS9W4J",
+      "type": "freedraw",
+      "x": 265,
+      "y": 648,
+      "width": 193,
+      "height": 1,
+      "angle": 0,
+      "strokeColor": "#e03131",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0m",
+      "roundness": null,
+      "seed": 1541081727,
+      "version": 60,
+      "versionNonce": 223121983,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1797258158328,
+      "created": 1797258156528,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          14,
+          -1
+        ],
+        [
+          21,
+          -1
+        ],
+        [
+          24,
+          -1
+        ],
+        [
+          29,
+          -1
+        ],
+        [
+          32,
+          -1
+        ],
+        [
+          36,
+          -1
+        ],
+        [
+          38,
+          -1
+        ],
+        [
+          42,
+          -1
+        ],
+        [
+          49,
+          -1
+        ],
+        [
+          59,
+          -1
+        ],
+        [
+          66,
+          -1
+        ],
+        [
+          75,
+          -1
+        ],
+        [
+          81,
+          -1
+        ],
+        [
+          85,
+          -1
+        ],
+        [
+          88,
+          -1
+        ],
+        [
+          90,
+          -1
+        ],
+        [
+          92,
+          -1
+        ],
+        [
+          96,
+          -1
+        ],
+        [
+          101,
+          -1
+        ],
+        [
+          107,
+          -1
+        ],
+        [
+          113,
+          -1
+        ],
+        [
+          118,
+          -1
+        ],
+        [
+          121,
+          -1
+        ],
+        [
+          125,
+          -1
+        ],
+        [
+          126,
+          -1
+        ],
+        [
+          131,
+          -1
+        ],
+        [
+          135,
+          -1
+        ],
+        [
+          138,
+          -1
+        ],
+        [
+          140,
+          -1
+        ],
+        [
+          142,
+          -1
+        ],
+        [
+          144,
+          -1
+        ],
+        [
+          146,
+          -1
+        ],
+        [
+          150,
+          -1
+        ],
+        [
+          154,
+          -1
+        ],
+        [
+          156,
+          -1
+        ],
+        [
+          159,
+          -1
+        ],
+        [
+          162,
+          -1
+        ],
+        [
+          165,
+          -1
+        ],
+        [
+          168,
+          -1
+        ],
+        [
+          169,
+          -1
+        ],
+        [
+          170,
+          -1
+        ],
+        [
+          173,
+          -1
+        ],
+        [
+          175,
+          -1
+        ],
+        [
+          176,
+          -1
+        ],
+        [
+          177,
+          -1
+        ],
+        [
+          178,
+          -1
+        ],
+        [
+          180,
+          -1
+        ],
+        [
+          182,
+          -1
+        ],
+        [
+          183,
+          -1
+        ],
+        [
+          184,
+          -1
+        ],
+        [
+          185,
+          -1
+        ],
+        [
+          186,
+          -1
+        ],
+        [
+          187,
+          -1
+        ],
+        [
+          190,
+          -1
+        ],
+        [
+          193,
+          -1
+        ],
+        [
+          193,
+          -1
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "k8SCzGFYqh9UiaMuq6Rk_",
+      "type": "freedraw",
+      "x": 513,
+      "y": 651,
+      "width": 366,
+      "height": 3,
+      "angle": 0,
+      "strokeColor": "#e03131",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0n",
+      "roundness": null,
+      "seed": 1292783231,
+      "version": 137,
+      "versionNonce": 1814205553,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1797258170008,
+      "created": 1797258166705,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          28,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          32,
+          0
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          38,
+          0
+        ],
+        [
+          40,
+          0
+        ],
+        [
+          43,
+          0
+        ],
+        [
+          47,
+          0
+        ],
+        [
+          51,
+          0
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          62,
+          0
+        ],
+        [
+          66,
+          0
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          75,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          87,
+          0
+        ],
+        [
+          90,
+          0
+        ],
+        [
+          94,
+          0
+        ],
+        [
+          99,
+          0
+        ],
+        [
+          102,
+          0
+        ],
+        [
+          104,
+          0
+        ],
+        [
+          107,
+          0
+        ],
+        [
+          109,
+          0
+        ],
+        [
+          112,
+          0
+        ],
+        [
+          114,
+          0
+        ],
+        [
+          117,
+          0
+        ],
+        [
+          120,
+          0
+        ],
+        [
+          122,
+          0
+        ],
+        [
+          126,
+          0
+        ],
+        [
+          132,
+          0
+        ],
+        [
+          138,
+          0
+        ],
+        [
+          144,
+          0
+        ],
+        [
+          151,
+          0
+        ],
+        [
+          154,
+          0
+        ],
+        [
+          157,
+          0
+        ],
+        [
+          161,
+          0
+        ],
+        [
+          165,
+          0
+        ],
+        [
+          169,
+          0
+        ],
+        [
+          171,
+          0
+        ],
+        [
+          172,
+          0
+        ],
+        [
+          174,
+          0
+        ],
+        [
+          176,
+          0
+        ],
+        [
+          177,
+          0
+        ],
+        [
+          178,
+          0
+        ],
+        [
+          182,
+          0
+        ],
+        [
+          186,
+          0
+        ],
+        [
+          187,
+          0
+        ],
+        [
+          188,
+          0
+        ],
+        [
+          191,
+          0
+        ],
+        [
+          193,
+          0
+        ],
+        [
+          196,
+          0
+        ],
+        [
+          200,
+          0
+        ],
+        [
+          203,
+          0
+        ],
+        [
+          206,
+          0
+        ],
+        [
+          209,
+          0
+        ],
+        [
+          211,
+          0
+        ],
+        [
+          212,
+          0
+        ],
+        [
+          214,
+          0
+        ],
+        [
+          216,
+          0
+        ],
+        [
+          217,
+          0
+        ],
+        [
+          219,
+          0
+        ],
+        [
+          220,
+          0
+        ],
+        [
+          222,
+          0
+        ],
+        [
+          223,
+          0
+        ],
+        [
+          225,
+          0
+        ],
+        [
+          228,
+          0
+        ],
+        [
+          232,
+          0
+        ],
+        [
+          234,
+          0
+        ],
+        [
+          239,
+          0
+        ],
+        [
+          243,
+          0
+        ],
+        [
+          247,
+          0
+        ],
+        [
+          251,
+          0
+        ],
+        [
+          256,
+          0
+        ],
+        [
+          259,
+          0
+        ],
+        [
+          260,
+          0
+        ],
+        [
+          261,
+          0
+        ],
+        [
+          263,
+          0
+        ],
+        [
+          264,
+          0
+        ],
+        [
+          265,
+          -1
+        ],
+        [
+          269,
+          -1
+        ],
+        [
+          270,
+          -1
+        ],
+        [
+          271,
+          -1
+        ],
+        [
+          273,
+          -1
+        ],
+        [
+          276,
+          -1
+        ],
+        [
+          279,
+          -1
+        ],
+        [
+          281,
+          -1
+        ],
+        [
+          282,
+          -1
+        ],
+        [
+          285,
+          -1
+        ],
+        [
+          286,
+          -1
+        ],
+        [
+          287,
+          -1
+        ],
+        [
+          288,
+          -1
+        ],
+        [
+          289,
+          -1
+        ],
+        [
+          290,
+          -1
+        ],
+        [
+          291,
+          -1
+        ],
+        [
+          292,
+          -1
+        ],
+        [
+          294,
+          -1
+        ],
+        [
+          296,
+          -1
+        ],
+        [
+          298,
+          -1
+        ],
+        [
+          299,
+          -1
+        ],
+        [
+          300,
+          -1
+        ],
+        [
+          301,
+          -1
+        ],
+        [
+          304,
+          -1
+        ],
+        [
+          305,
+          -1
+        ],
+        [
+          306,
+          -1
+        ],
+        [
+          307,
+          -1
+        ],
+        [
+          310,
+          -1
+        ],
+        [
+          312,
+          -1
+        ],
+        [
+          315,
+          -1
+        ],
+        [
+          319,
+          0
+        ],
+        [
+          324,
+          0
+        ],
+        [
+          329,
+          0
+        ],
+        [
+          334,
+          0
+        ],
+        [
+          339,
+          0
+        ],
+        [
+          341,
+          0
+        ],
+        [
+          344,
+          0
+        ],
+        [
+          347,
+          1
+        ],
+        [
+          352,
+          1
+        ],
+        [
+          354,
+          1
+        ],
+        [
+          358,
+          2
+        ],
+        [
+          361,
+          2
+        ],
+        [
+          365,
+          2
+        ],
+        [
+          366,
+          2
+        ],
+        [
+          366,
+          2
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "MB03eeSk13-w4-fyh1Lq3",
+      "type": "freedraw",
+      "x": 473,
+      "y": 646,
+      "width": 35,
+      "height": 3,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0o",
+      "roundness": null,
+      "seed": 170781535,
+      "version": 18,
+      "versionNonce": 1023965311,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1797258175441,
+      "created": 1797258174560,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          16,
+          -1
+        ],
+        [
+          19,
+          -1
+        ],
+        [
+          22,
+          -1
+        ],
+        [
+          26,
+          -2
+        ],
+        [
+          29,
+          -3
+        ],
+        [
+          32,
+          -3
+        ],
+        [
+          33,
+          -3
+        ],
+        [
+          35,
+          -3
+        ],
+        [
+          35,
+          -3
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "J4v88x-xbPFuIdYXcWjvb",
+      "type": "freedraw",
+      "x": 1058,
+      "y": 174,
+      "width": 0,
+      "height": 36,
+      "angle": 0,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0p",
+      "roundness": null,
+      "seed": 1475562161,
+      "version": 19,
+      "versionNonce": 907446895,
+      "isDeleted": true,
+      "boundElements": [],
+      "updated": 1797258214977,
+      "created": 1797258192082,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          23
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          0,
+          33
+        ],
+        [
+          0,
+          35
+        ],
+        [
+          0,
+          36
+        ],
+        [
+          0,
+          35
+        ],
+        [
+          0,
+          35
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "zrMpaaxq-0rKpXQVqHEsC",
+      "type": "freedraw",
+      "x": 1058,
+      "y": 177,
+      "width": 15,
+      "height": 19,
+      "angle": 0,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0q",
+      "roundness": null,
+      "seed": 1452593521,
+      "version": 30,
+      "versionNonce": 1145100289,
+      "isDeleted": true,
+      "boundElements": [],
+      "updated": 1797258214977,
+      "created": 1797258193689,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          11,
+          19
+        ],
+        [
+          10,
+          19
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          1,
+          19
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "XJxw3k5nsralOPjq6bvFS",
+      "type": "freedraw",
+      "x": 1210,
+      "y": 180,
+      "width": 31,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0r",
+      "roundness": null,
+      "seed": 1364276223,
+      "version": 55,
+      "versionNonce": 1095249889,
+      "isDeleted": true,
+      "boundElements": [],
+      "updated": 1797258216236,
+      "created": 1797258196946,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          23
+        ],
+        [
+          0,
+          27
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          5,
+          34
+        ],
+        [
+          7,
+          37
+        ],
+        [
+          9,
+          38
+        ],
+        [
+          10,
+          39
+        ],
+        [
+          11,
+          39
+        ],
+        [
+          14,
+          39
+        ],
+        [
+          17,
+          39
+        ],
+        [
+          20,
+          39
+        ],
+        [
+          24,
+          38
+        ],
+        [
+          27,
+          36
+        ],
+        [
+          29,
+          33
+        ],
+        [
+          30,
+          33
+        ],
+        [
+          30,
+          32
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          31,
+          29
+        ],
+        [
+          31,
+          28
+        ],
+        [
+          31,
+          27
+        ],
+        [
+          31,
+          26
+        ],
+        [
+          31,
+          23
+        ],
+        [
+          31,
+          22
+        ],
+        [
+          29,
+          17
+        ],
+        [
+          26,
+          14
+        ],
+        [
+          25,
+          12
+        ],
+        [
+          22,
+          11
+        ],
+        [
+          20,
+          9
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "unmDyJLYvJrv-ZlqPKLW1",
+      "type": "freedraw",
+      "x": 1229,
+      "y": 208,
+      "width": 15,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0s",
+      "roundness": null,
+      "seed": 1996596689,
+      "version": 15,
+      "versionNonce": 2002357185,
+      "isDeleted": true,
+      "boundElements": [],
+      "updated": 1797258217177,
+      "created": 1797258201266,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          15,
+          0
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "tScsL7Du0TCvHgQViT1Ol",
+      "type": "text",
+      "x": 1059,
+      "y": 161.4741994719417,
+      "width": 44.12799072265628,
+      "height": 79.02580052805831,
+      "angle": 0,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0t",
+      "roundness": null,
+      "seed": 1049914273,
+      "version": 68,
+      "versionNonce": 1924202913,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258268377,
+      "created": 1797258218939,
+      "link": null,
+      "locked": false,
+      "text": "P",
+      "fontSize": 63.22064042244664,
+      "baseFontSize": null,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "P",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "labelPosition": null
+    },
+    {
+      "id": "HAnWSlgQkd_tdoG4bEfZj",
+      "type": "text",
+      "x": 1307,
+      "y": 169.4741994719417,
+      "width": 32.959994845920164,
+      "height": 59.02580052805831,
+      "angle": 0,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0tV",
+      "roundness": null,
+      "seed": 832199791,
+      "version": 124,
+      "versionNonce": 420658575,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258295165,
+      "created": 1797258290513,
+      "link": null,
+      "locked": false,
+      "text": "P",
+      "fontSize": 47.220640422446635,
+      "baseFontSize": null,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "P",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "labelPosition": null
+    },
+    {
+      "id": "vvsQIJ1y81QpaO99v53Un",
+      "type": "text",
+      "x": 1351.0176633721348,
+      "y": 145.5211886424729,
+      "width": 25.24057221402825,
+      "height": 61.86498893801994,
+      "angle": 3.1529098348812106,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0td",
+      "roundness": null,
+      "seed": 1796615585,
+      "version": 302,
+      "versionNonce": 341936769,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258331869,
+      "created": 1797258304737,
+      "link": null,
+      "locked": false,
+      "text": "^",
+      "fontSize": 49.49199115041594,
+      "baseFontSize": null,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "^",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "labelPosition": null
+    },
+    {
+      "id": "pLrSRwgYYQJS_BKwCNVxJ",
+      "type": "text",
+      "x": 1390,
+      "y": 169.4741994719417,
+      "width": 36.26495361328125,
+      "height": 59.0258005280583,
+      "angle": 0,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0tl",
+      "roundness": null,
+      "seed": 990864065,
+      "version": 162,
+      "versionNonce": 99774945,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258301810,
+      "created": 1797258296937,
+      "link": null,
+      "locked": false,
+      "text": "Q",
+      "fontSize": 47.220640422446635,
+      "baseFontSize": null,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Q",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "labelPosition": null
+    },
+    {
+      "id": "Ehxg55XFdCG17RSie0nbP",
+      "type": "text",
+      "x": 1203,
+      "y": 159.4741994719417,
+      "width": 48.552947998046875,
+      "height": 79.0258005280583,
+      "angle": 0,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0u",
+      "roundness": null,
+      "seed": 2038279951,
+      "version": 124,
+      "versionNonce": 321805359,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258281050,
+      "created": 1797258272296,
+      "link": null,
+      "locked": false,
+      "text": "Q",
+      "fontSize": 63.22064042244664,
+      "baseFontSize": null,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Q",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "labelPosition": null
+    },
+    {
+      "id": "5mi5lShNGFWJn9Q3S8d6d",
+      "type": "freedraw",
+      "x": 474,
+      "y": 165,
+      "width": 0.0001,
+      "height": 0.0001,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0v",
+      "roundness": null,
+      "seed": 2147097231,
+      "version": 3,
+      "versionNonce": 1191310785,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258354926,
+      "created": 1797258354872,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0001,
+          0.0001
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "_zmm4eWNqkNeS_HRDXlRK",
+      "type": "freedraw",
+      "x": 1061,
+      "y": 260,
+      "width": 46,
+      "height": 50,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0w",
+      "roundness": null,
+      "seed": 457062785,
+      "version": 40,
+      "versionNonce": 497438465,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258361814,
+      "created": 1797258360480,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          5,
+          25
+        ],
+        [
+          5,
+          28
+        ],
+        [
+          5,
+          29
+        ],
+        [
+          5,
+          30
+        ],
+        [
+          5,
+          32
+        ],
+        [
+          6,
+          37
+        ],
+        [
+          6,
+          42
+        ],
+        [
+          6,
+          45
+        ],
+        [
+          6,
+          44
+        ],
+        [
+          7,
+          43
+        ],
+        [
+          8,
+          39
+        ],
+        [
+          10,
+          36
+        ],
+        [
+          10,
+          32
+        ],
+        [
+          12,
+          30
+        ],
+        [
+          12,
+          29
+        ],
+        [
+          12,
+          28
+        ],
+        [
+          14,
+          26
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          22,
+          18
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          28,
+          13
+        ],
+        [
+          32,
+          9
+        ],
+        [
+          36,
+          5
+        ],
+        [
+          39,
+          2
+        ],
+        [
+          41,
+          1
+        ],
+        [
+          41,
+          -1
+        ],
+        [
+          42,
+          -2
+        ],
+        [
+          43,
+          -3
+        ],
+        [
+          44,
+          -4
+        ],
+        [
+          45,
+          -5
+        ],
+        [
+          46,
+          -5
+        ],
+        [
+          46,
+          -5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "MpdFdPOQki4UdcJy63Z0d",
+      "type": "freedraw",
+      "x": 1208,
+      "y": 256,
+      "width": 39,
+      "height": 56,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0x",
+      "roundness": null,
+      "seed": 1896694465,
+      "version": 31,
+      "versionNonce": 1460625569,
+      "isDeleted": true,
+      "boundElements": null,
+      "updated": 1797258369055,
+      "created": 1797258364903,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          3,
+          27
+        ],
+        [
+          3,
+          32
+        ],
+        [
+          4,
+          37
+        ],
+        [
+          7,
+          43
+        ],
+        [
+          8,
+          47
+        ],
+        [
+          10,
+          50
+        ],
+        [
+          11,
+          53
+        ],
+        [
+          12,
+          55
+        ],
+        [
+          13,
+          56
+        ],
+        [
+          13,
+          55
+        ],
+        [
+          15,
+          53
+        ],
+        [
+          18,
+          46
+        ],
+        [
+          21,
+          40
+        ],
+        [
+          27,
+          31
+        ],
+        [
+          29,
+          25
+        ],
+        [
+          31,
+          21
+        ],
+        [
+          32,
+          18
+        ],
+        [
+          33,
+          16
+        ],
+        [
+          36,
+          10
+        ],
+        [
+          37,
+          6
+        ],
+        [
+          38,
+          3
+        ],
+        [
+          39,
+          0
+        ],
+        [
+          39,
+          0
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "F1XZd7sxlQwe3jHEO0R_R",
+      "type": "freedraw",
+      "x": 1207,
+      "y": 252,
+      "width": 0,
+      "height": 57,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0y",
+      "roundness": null,
+      "seed": 1483644943,
+      "version": 14,
+      "versionNonce": 1670715119,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258371951,
+      "created": 1797258371646,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          29
+        ],
+        [
+          0,
+          36
+        ],
+        [
+          0,
+          42
+        ],
+        [
+          0,
+          46
+        ],
+        [
+          0,
+          51
+        ],
+        [
+          0,
+          56
+        ],
+        [
+          0,
+          57
+        ],
+        [
+          0,
+          57
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "TzrWPXz0SJfLFMz2b6CL5",
+      "type": "freedraw",
+      "x": 1207,
+      "y": 252,
+      "width": 31,
+      "height": 2,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0z",
+      "roundness": null,
+      "seed": 572614447,
+      "version": 12,
+      "versionNonce": 1542191087,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258372847,
+      "created": 1797258372432,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          4,
+          -2
+        ],
+        [
+          8,
+          -2
+        ],
+        [
+          15,
+          -2
+        ],
+        [
+          24,
+          -2
+        ],
+        [
+          26,
+          -2
+        ],
+        [
+          27,
+          -2
+        ],
+        [
+          30,
+          -2
+        ],
+        [
+          31,
+          -2
+        ],
+        [
+          31,
+          -2
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "Avrr1xDLXCrqElHHrCbYL",
+      "type": "freedraw",
+      "x": 1205,
+      "y": 268,
+      "width": 34,
+      "height": 1,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b10",
+      "roundness": null,
+      "seed": 1223952431,
+      "version": 16,
+      "versionNonce": 1783998767,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258373758,
+      "created": 1797258373303,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          27,
+          0
+        ],
+        [
+          28,
+          0
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          33,
+          -1
+        ],
+        [
+          34,
+          -1
+        ],
+        [
+          34,
+          -1
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "VnB9NqjMGbtOBGYjVhJDL",
+      "type": "freedraw",
+      "x": 1071,
+      "y": 350,
+      "width": 4,
+      "height": 58,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b11",
+      "roundness": null,
+      "seed": 1997695343,
+      "version": 22,
+      "versionNonce": 1451691215,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258379215,
+      "created": 1797258378496,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          33
+        ],
+        [
+          3,
+          38
+        ],
+        [
+          4,
+          42
+        ],
+        [
+          4,
+          44
+        ],
+        [
+          4,
+          47
+        ],
+        [
+          4,
+          48
+        ],
+        [
+          4,
+          49
+        ],
+        [
+          4,
+          51
+        ],
+        [
+          4,
+          54
+        ],
+        [
+          4,
+          56
+        ],
+        [
+          4,
+          57
+        ],
+        [
+          4,
+          58
+        ],
+        [
+          4,
+          58
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "b1y1_76pNVNB-WBbaPDlH",
+      "type": "freedraw",
+      "x": 1072,
+      "y": 355,
+      "width": 5,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b12",
+      "roundness": null,
+      "seed": 1068983567,
+      "version": 7,
+      "versionNonce": 226551183,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258380423,
+      "created": 1797258380103,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "8S3trtPvpiZZlqXLTV8tK",
+      "type": "freedraw",
+      "x": 1072,
+      "y": 358,
+      "width": 30,
+      "height": 1,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b13",
+      "roundness": null,
+      "seed": 1193414095,
+      "version": 15,
+      "versionNonce": 1000679873,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258382063,
+      "created": 1797258381599,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          22,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          25,
+          -1
+        ],
+        [
+          27,
+          -1
+        ],
+        [
+          28,
+          -1
+        ],
+        [
+          29,
+          -1
+        ],
+        [
+          30,
+          -1
+        ],
+        [
+          30,
+          -1
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "63UXSH9aMHooH-cbkb4mk",
+      "type": "freedraw",
+      "x": 1072,
+      "y": 375,
+      "width": 37,
+      "height": 2,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b14",
+      "roundness": null,
+      "seed": 2141482369,
+      "version": 14,
+      "versionNonce": 311416993,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258383071,
+      "created": 1797258382680,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          5,
+          -2
+        ],
+        [
+          12,
+          -2
+        ],
+        [
+          21,
+          -2
+        ],
+        [
+          27,
+          -2
+        ],
+        [
+          28,
+          -2
+        ],
+        [
+          29,
+          -2
+        ],
+        [
+          30,
+          -2
+        ],
+        [
+          34,
+          -2
+        ],
+        [
+          36,
+          -2
+        ],
+        [
+          37,
+          -2
+        ],
+        [
+          37,
+          -2
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "KIpnOZDO9wVMgJmAOP86e",
+      "type": "freedraw",
+      "x": 1188,
+      "y": 352,
+      "width": 56,
+      "height": 57,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b15",
+      "roundness": null,
+      "seed": 1662575713,
+      "version": 34,
+      "versionNonce": 1964412481,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258384902,
+      "created": 1797258383967,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          7,
+          23
+        ],
+        [
+          11,
+          30
+        ],
+        [
+          13,
+          35
+        ],
+        [
+          14,
+          38
+        ],
+        [
+          15,
+          40
+        ],
+        [
+          16,
+          42
+        ],
+        [
+          17,
+          44
+        ],
+        [
+          18,
+          45
+        ],
+        [
+          20,
+          47
+        ],
+        [
+          21,
+          48
+        ],
+        [
+          22,
+          48
+        ],
+        [
+          23,
+          48
+        ],
+        [
+          28,
+          44
+        ],
+        [
+          32,
+          40
+        ],
+        [
+          37,
+          33
+        ],
+        [
+          39,
+          31
+        ],
+        [
+          43,
+          24
+        ],
+        [
+          45,
+          20
+        ],
+        [
+          47,
+          15
+        ],
+        [
+          49,
+          10
+        ],
+        [
+          51,
+          6
+        ],
+        [
+          51,
+          4
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          54,
+          -5
+        ],
+        [
+          55,
+          -6
+        ],
+        [
+          56,
+          -8
+        ],
+        [
+          56,
+          -9
+        ],
+        [
+          56,
+          -9
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "GMeqJqr1yB8XH-ohTwI5c",
+      "type": "freedraw",
+      "x": 1074,
+      "y": 444,
+      "width": 3,
+      "height": 67,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b16",
+      "roundness": null,
+      "seed": 1181135361,
+      "version": 32,
+      "versionNonce": 910299137,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258386623,
+      "created": 1797258386023,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          -1,
+          14
+        ],
+        [
+          -2,
+          18
+        ],
+        [
+          -2,
+          19
+        ],
+        [
+          -2,
+          22
+        ],
+        [
+          -3,
+          24
+        ],
+        [
+          -3,
+          25
+        ],
+        [
+          -3,
+          28
+        ],
+        [
+          -3,
+          30
+        ],
+        [
+          -3,
+          32
+        ],
+        [
+          -3,
+          33
+        ],
+        [
+          -3,
+          35
+        ],
+        [
+          -3,
+          39
+        ],
+        [
+          -3,
+          41
+        ],
+        [
+          -3,
+          43
+        ],
+        [
+          -3,
+          44
+        ],
+        [
+          -3,
+          48
+        ],
+        [
+          -3,
+          49
+        ],
+        [
+          -3,
+          51
+        ],
+        [
+          -3,
+          54
+        ],
+        [
+          -3,
+          56
+        ],
+        [
+          -3,
+          60
+        ],
+        [
+          -3,
+          62
+        ],
+        [
+          -3,
+          64
+        ],
+        [
+          -3,
+          66
+        ],
+        [
+          -3,
+          67
+        ],
+        [
+          -3,
+          66
+        ],
+        [
+          -3,
+          66
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "B60H86s4BlEs_uFydkEyn",
+      "type": "freedraw",
+      "x": 1074,
+      "y": 446,
+      "width": 52,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b17",
+      "roundness": null,
+      "seed": 1416414145,
+      "version": 16,
+      "versionNonce": 1569469121,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258392071,
+      "created": 1797258391455,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          27,
+          0
+        ],
+        [
+          28,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          31,
+          0
+        ],
+        [
+          38,
+          0
+        ],
+        [
+          46,
+          0
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          52,
+          0
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "Cc7zcUqEstwXgRNGYzQVQ",
+      "type": "freedraw",
+      "x": 1073,
+      "y": 469,
+      "width": 52,
+      "height": 3,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b18",
+      "roundness": null,
+      "seed": 2015180417,
+      "version": 22,
+      "versionNonce": 650799393,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258395975,
+      "created": 1797258394887,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          16,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          28,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          31,
+          0
+        ],
+        [
+          33,
+          0
+        ],
+        [
+          35,
+          -1
+        ],
+        [
+          37,
+          -1
+        ],
+        [
+          39,
+          -1
+        ],
+        [
+          41,
+          -3
+        ],
+        [
+          45,
+          -3
+        ],
+        [
+          47,
+          -3
+        ],
+        [
+          49,
+          -3
+        ],
+        [
+          50,
+          -3
+        ],
+        [
+          52,
+          -3
+        ],
+        [
+          52,
+          -3
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "y3riu3M6aBoy_Bj-23F7r",
+      "type": "freedraw",
+      "x": 1207,
+      "y": 439,
+      "width": 12,
+      "height": 67,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b19",
+      "roundness": null,
+      "seed": 759780577,
+      "version": 23,
+      "versionNonce": 1996910863,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258398081,
+      "created": 1797258397625,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          18
+        ],
+        [
+          5,
+          23
+        ],
+        [
+          7,
+          31
+        ],
+        [
+          9,
+          39
+        ],
+        [
+          9,
+          45
+        ],
+        [
+          10,
+          49
+        ],
+        [
+          10,
+          53
+        ],
+        [
+          10,
+          55
+        ],
+        [
+          10,
+          56
+        ],
+        [
+          10,
+          57
+        ],
+        [
+          10,
+          59
+        ],
+        [
+          10,
+          62
+        ],
+        [
+          12,
+          65
+        ],
+        [
+          12,
+          66
+        ],
+        [
+          12,
+          67
+        ],
+        [
+          12,
+          67
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "WjCYAdAOu4lbtV5pirr1s",
+      "type": "freedraw",
+      "x": 1210,
+      "y": 440,
+      "width": 25,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1A",
+      "roundness": null,
+      "seed": 643479887,
+      "version": 9,
+      "versionNonce": 1204448929,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258399640,
+      "created": 1797258399289,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          24,
+          0
+        ],
+        [
+          25,
+          0
+        ],
+        [
+          25,
+          0
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "DBls9aLN5FdCU-F9jQIww",
+      "type": "freedraw",
+      "x": 1213,
+      "y": 464,
+      "width": 34,
+      "height": 3,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1B",
+      "roundness": null,
+      "seed": 1864759905,
+      "version": 20,
+      "versionNonce": 1304470817,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258403375,
+      "created": 1797258402096,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          -2
+        ],
+        [
+          9,
+          -2
+        ],
+        [
+          10,
+          -2
+        ],
+        [
+          11,
+          -2
+        ],
+        [
+          12,
+          -2
+        ],
+        [
+          15,
+          -2
+        ],
+        [
+          17,
+          -2
+        ],
+        [
+          18,
+          -2
+        ],
+        [
+          19,
+          -2
+        ],
+        [
+          20,
+          -2
+        ],
+        [
+          24,
+          -3
+        ],
+        [
+          29,
+          -3
+        ],
+        [
+          33,
+          -3
+        ],
+        [
+          34,
+          -3
+        ],
+        [
+          34,
+          -3
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "kuMRL3QAWKa7KtdU_8gmT",
+      "type": "freedraw",
+      "x": 1353,
+      "y": 258,
+      "width": 73,
+      "height": 72,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1C",
+      "roundness": null,
+      "seed": 14717153,
+      "version": 29,
+      "versionNonce": 1102196449,
+      "isDeleted": true,
+      "boundElements": null,
+      "updated": 1797258414015,
+      "created": 1797258411089,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          14,
+          24
+        ],
+        [
+          21,
+          38
+        ],
+        [
+          28,
+          53
+        ],
+        [
+          33,
+          63
+        ],
+        [
+          37,
+          69
+        ],
+        [
+          37,
+          72
+        ],
+        [
+          38,
+          71
+        ],
+        [
+          41,
+          64
+        ],
+        [
+          46,
+          53
+        ],
+        [
+          52,
+          46
+        ],
+        [
+          54,
+          42
+        ],
+        [
+          56,
+          39
+        ],
+        [
+          57,
+          38
+        ],
+        [
+          57,
+          37
+        ],
+        [
+          60,
+          33
+        ],
+        [
+          63,
+          28
+        ],
+        [
+          65,
+          26
+        ],
+        [
+          67,
+          23
+        ],
+        [
+          69,
+          20
+        ],
+        [
+          70,
+          19
+        ],
+        [
+          71,
+          17
+        ],
+        [
+          73,
+          16
+        ],
+        [
+          73,
+          16
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "GGULAtifvY9ZpndEKQhU3",
+      "type": "freedraw",
+      "x": 1346,
+      "y": 246,
+      "width": 53,
+      "height": 48,
+      "angle": 0,
+      "strokeColor": "#f08c00",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1D",
+      "roundness": null,
+      "seed": 835329487,
+      "version": 27,
+      "versionNonce": 1337664719,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258428722,
+      "created": 1797258415225,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          21,
+          28
+        ],
+        [
+          26,
+          35
+        ],
+        [
+          28,
+          39
+        ],
+        [
+          30,
+          41
+        ],
+        [
+          30,
+          42
+        ],
+        [
+          31,
+          42
+        ],
+        [
+          31,
+          43
+        ],
+        [
+          32,
+          43
+        ],
+        [
+          32,
+          44
+        ],
+        [
+          33,
+          44
+        ],
+        [
+          34,
+          41
+        ],
+        [
+          37,
+          36
+        ],
+        [
+          40,
+          30
+        ],
+        [
+          45,
+          17
+        ],
+        [
+          48,
+          11
+        ],
+        [
+          49,
+          7
+        ],
+        [
+          50,
+          4
+        ],
+        [
+          51,
+          1
+        ],
+        [
+          52,
+          -1
+        ],
+        [
+          53,
+          -4
+        ],
+        [
+          53,
+          -4
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "ldGM7Qy15qJ92XYPslXBm",
+      "type": "freedraw",
+      "x": 1355,
+      "y": 355,
+      "width": 64,
+      "height": 63,
+      "angle": 0,
+      "strokeColor": "#f08c00",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1E",
+      "roundness": null,
+      "seed": 1783672239,
+      "version": 31,
+      "versionNonce": 255883137,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258430761,
+      "created": 1797258416521,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          13,
+          25
+        ],
+        [
+          16,
+          30
+        ],
+        [
+          19,
+          33
+        ],
+        [
+          21,
+          38
+        ],
+        [
+          22,
+          39
+        ],
+        [
+          24,
+          40
+        ],
+        [
+          25,
+          42
+        ],
+        [
+          26,
+          44
+        ],
+        [
+          27,
+          44
+        ],
+        [
+          28,
+          44
+        ],
+        [
+          29,
+          42
+        ],
+        [
+          32,
+          37
+        ],
+        [
+          35,
+          33
+        ],
+        [
+          39,
+          27
+        ],
+        [
+          46,
+          20
+        ],
+        [
+          50,
+          13
+        ],
+        [
+          54,
+          6
+        ],
+        [
+          59,
+          -2
+        ],
+        [
+          62,
+          -11
+        ],
+        [
+          63,
+          -15
+        ],
+        [
+          64,
+          -17
+        ],
+        [
+          64,
+          -19
+        ],
+        [
+          64,
+          -19
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "srL3649O9xbEizO5Ml27g",
+      "type": "freedraw",
+      "x": 1371,
+      "y": 452,
+      "width": 1,
+      "height": 42,
+      "angle": 0,
+      "strokeColor": "#f08c00",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1F",
+      "roundness": null,
+      "seed": 869016015,
+      "version": 11,
+      "versionNonce": 1341012769,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258437033,
+      "created": 1797258418024,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          31
+        ],
+        [
+          1,
+          38
+        ],
+        [
+          1,
+          40
+        ],
+        [
+          1,
+          42
+        ],
+        [
+          1,
+          42
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "ui9lOqzUkyiFzGpmpNS30",
+      "type": "freedraw",
+      "x": 1369,
+      "y": 455,
+      "width": 42,
+      "height": 11,
+      "angle": 0,
+      "strokeColor": "#f08c00",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1G",
+      "roundness": null,
+      "seed": 290066607,
+      "version": 10,
+      "versionNonce": 113442191,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258439497,
+      "created": 1797258418833,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          8,
+          -4
+        ],
+        [
+          20,
+          -8
+        ],
+        [
+          32,
+          -11
+        ],
+        [
+          40,
+          -11
+        ],
+        [
+          42,
+          -11
+        ],
+        [
+          42,
+          -11
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "NW8lZIQVrNZRAdzNJegv5",
+      "type": "freedraw",
+      "x": 1372,
+      "y": 472,
+      "width": 52,
+      "height": 10,
+      "angle": 0,
+      "strokeColor": "#f08c00",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1H",
+      "roundness": null,
+      "seed": 1197396225,
+      "version": 16,
+      "versionNonce": 609289007,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258434113,
+      "created": 1797258422369,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          7,
+          -4
+        ],
+        [
+          12,
+          -6
+        ],
+        [
+          18,
+          -7
+        ],
+        [
+          26,
+          -7
+        ],
+        [
+          31,
+          -8
+        ],
+        [
+          37,
+          -9
+        ],
+        [
+          43,
+          -9
+        ],
+        [
+          49,
+          -10
+        ],
+        [
+          50,
+          -10
+        ],
+        [
+          52,
+          -10
+        ],
+        [
+          52,
+          -10
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "ApZYXv82AzCA69cYgJzb6",
+      "type": "freedraw",
+      "x": 895,
+      "y": 377,
+      "width": 0.0001,
+      "height": 0.0001,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1I",
+      "roundness": null,
+      "seed": 751281199,
+      "version": 3,
+      "versionNonce": 278415905,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258559644,
+      "created": 1797258559581,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0001,
+          0.0001
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "tFZ56YPKH-YVlGS2STzei",
+      "type": "freedraw",
+      "x": 1057,
+      "y": 552,
+      "width": 80,
+      "height": 72,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1J",
+      "roundness": null,
+      "seed": 332592609,
+      "version": 24,
+      "versionNonce": 601902177,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258560892,
+      "created": 1797258560373,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          15,
+          33
+        ],
+        [
+          21,
+          48
+        ],
+        [
+          27,
+          61
+        ],
+        [
+          31,
+          67
+        ],
+        [
+          31,
+          69
+        ],
+        [
+          32,
+          67
+        ],
+        [
+          34,
+          63
+        ],
+        [
+          43,
+          50
+        ],
+        [
+          52,
+          36
+        ],
+        [
+          60,
+          26
+        ],
+        [
+          65,
+          18
+        ],
+        [
+          68,
+          13
+        ],
+        [
+          70,
+          10
+        ],
+        [
+          73,
+          6
+        ],
+        [
+          75,
+          3
+        ],
+        [
+          77,
+          0
+        ],
+        [
+          80,
+          -2
+        ],
+        [
+          80,
+          -3
+        ],
+        [
+          80,
+          -3
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "4G3m23f27_22JZN31qZMd",
+      "type": "freedraw",
+      "x": 1178,
+      "y": 550,
+      "width": 83,
+      "height": 68,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1K",
+      "roundness": null,
+      "seed": 774858785,
+      "version": 32,
+      "versionNonce": 717915681,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258562324,
+      "created": 1797258561452,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          9,
+          21
+        ],
+        [
+          16,
+          37
+        ],
+        [
+          19,
+          48
+        ],
+        [
+          22,
+          60
+        ],
+        [
+          23,
+          67
+        ],
+        [
+          23,
+          68
+        ],
+        [
+          24,
+          68
+        ],
+        [
+          28,
+          64
+        ],
+        [
+          35,
+          56
+        ],
+        [
+          42,
+          48
+        ],
+        [
+          48,
+          43
+        ],
+        [
+          52,
+          38
+        ],
+        [
+          56,
+          34
+        ],
+        [
+          61,
+          30
+        ],
+        [
+          67,
+          25
+        ],
+        [
+          71,
+          22
+        ],
+        [
+          72,
+          22
+        ],
+        [
+          75,
+          19
+        ],
+        [
+          77,
+          17
+        ],
+        [
+          78,
+          17
+        ],
+        [
+          79,
+          16
+        ],
+        [
+          80,
+          14
+        ],
+        [
+          81,
+          12
+        ],
+        [
+          81,
+          10
+        ],
+        [
+          83,
+          8
+        ],
+        [
+          83,
+          7
+        ],
+        [
+          83,
+          6
+        ],
+        [
+          83,
+          6
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "wIjVKS2_mpme3KnNqsK1D",
+      "type": "freedraw",
+      "x": 1348,
+      "y": 541,
+      "width": 13,
+      "height": 55,
+      "angle": 0,
+      "strokeColor": "#a5d8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1L",
+      "roundness": null,
+      "seed": 1000747489,
+      "version": 16,
+      "versionNonce": 214025359,
+      "isDeleted": true,
+      "boundElements": null,
+      "updated": 1797258577229,
+      "created": 1797258563468,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          7,
+          27
+        ],
+        [
+          9,
+          37
+        ],
+        [
+          9,
+          40
+        ],
+        [
+          9,
+          41
+        ],
+        [
+          10,
+          45
+        ],
+        [
+          11,
+          47
+        ],
+        [
+          12,
+          51
+        ],
+        [
+          13,
+          54
+        ],
+        [
+          13,
+          55
+        ],
+        [
+          13,
+          55
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "3_fx6TVgFfE15IyWMXPAN",
+      "type": "freedraw",
+      "x": 128,
+      "y": 672,
+      "width": 0.0001,
+      "height": 0.0001,
+      "angle": 0,
+      "strokeColor": "#f08c00",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1M",
+      "roundness": null,
+      "seed": 1175640559,
+      "version": 4,
+      "versionNonce": 2120852513,
+      "isDeleted": true,
+      "boundElements": null,
+      "updated": 1797258575916,
+      "created": 1797258574120,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0001,
+          0.0001
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    },
+    {
+      "id": "F2owmrjqP-pG_LnbV2P7W",
+      "type": "freedraw",
+      "x": 1352,
+      "y": 554,
+      "width": 92,
+      "height": 77,
+      "angle": 0,
+      "strokeColor": "#f08c00",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b1N",
+      "roundness": null,
+      "seed": 670247873,
+      "version": 35,
+      "versionNonce": 191593711,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797258579836,
+      "created": 1797258578949,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          13,
+          20
+        ],
+        [
+          16,
+          26
+        ],
+        [
+          19,
+          30
+        ],
+        [
+          20,
+          32
+        ],
+        [
+          24,
+          34
+        ],
+        [
+          27,
+          37
+        ],
+        [
+          30,
+          39
+        ],
+        [
+          34,
+          45
+        ],
+        [
+          36,
+          51
+        ],
+        [
+          37,
+          58
+        ],
+        [
+          37,
+          63
+        ],
+        [
+          37,
+          64
+        ],
+        [
+          38,
+          64
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          49,
+          52
+        ],
+        [
+          58,
+          42
+        ],
+        [
+          66,
+          33
+        ],
+        [
+          70,
+          29
+        ],
+        [
+          73,
+          25
+        ],
+        [
+          74,
+          21
+        ],
+        [
+          76,
+          16
+        ],
+        [
+          80,
+          8
+        ],
+        [
+          83,
+          3
+        ],
+        [
+          86,
+          -1
+        ],
+        [
+          88,
+          -5
+        ],
+        [
+          90,
+          -8
+        ],
+        [
+          91,
+          -11
+        ],
+        [
+          92,
+          -12
+        ],
+        [
+          92,
+          -13
+        ],
+        [
+          92,
+          -13
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "strokeOptions": {
+        "variability": "constant",
+        "streamline": 0.5
+      }
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff",
+    "lockedMultiSelections": {}
+  },
+  "files": {}
+}
